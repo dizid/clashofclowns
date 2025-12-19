@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-b from-clash-dark to-clash-darker min-h-screen text-white;
+    font-family: 'Bangers', cursive;
+  }
+}
+
+@layer components {
+  .btn-clash {
+    @apply px-6 py-3 bg-gradient-to-b from-yellow-400 to-yellow-600 text-clash-dark font-bold rounded-lg
+           border-4 border-yellow-700 shadow-lg transform transition-all duration-150
+           hover:scale-105 hover:from-yellow-300 hover:to-yellow-500
+           active:scale-95 active:from-yellow-500 active:to-yellow-700;
+  }
+
+  .card-clash {
+    @apply bg-gradient-to-b from-purple-800 to-purple-950 rounded-xl border-4 border-purple-600
+           shadow-2xl p-4;
+  }
+
+  .text-stroke {
+    -webkit-text-stroke: 2px #000;
+    text-shadow: 3px 3px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+  }
+}
+
+/* Screen shake animation */
+.screen-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Hog Rider text effect */
+.hog-text {
+  background: linear-gradient(180deg, #ff6b6b 0%, #c92a2a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(3px 3px 0 #000);
+}
+
+/* Elixir bar glow */
+.elixir-glow {
+  box-shadow: 0 0 20px #e040fb, 0 0 40px #e040fb;
+}
+
+/* Gold shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-shimmer {
+  background: linear-gradient(90deg, #ffc107 0%, #fff59d 50%, #ffc107 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Emote bounce */
+.emote-pop {
+  animation: bounceIn 0.3s ease-out;
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0) rotate(-10deg); }
+  50% { transform: scale(1.3) rotate(5deg); }
+  100% { transform: scale(1) rotate(0); }
+}
