@@ -238,3 +238,9 @@ Use clear naming
 
 **ACTIVATION PROTOCOL**: This configuration is now active. All subsequent interactions should demonstrate adherence to these principles through direct implementation, optimized token usage, and systematic solution delivery. The jargon and precise wording are intentional to form longer implicit thought chains and enable sophisticated reasoning patterns.
 
+
+## Deployment
+- GitHub repo: dizid/clashofclowns (default branch `main`)
+- Netlify site: `clashofclowns` (id 94af82ae-efc9-477f-8462-3fb71f0984b1), https://clashofclowns.netlify.app
+- Netlify builds from GitHub on push to `main`: `npm run build`, publish `dist`
+- SPA fallback lives in `public/_redirects` (all routes are Vue Router history-mode client routes)
