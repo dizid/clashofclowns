@@ -21,6 +21,8 @@ const routes = [
   { path: '/clan', name: 'clan', component: ClanChat },
   { path: '/tilt', name: 'tilt', component: TrophyTilt },
   { path: '/balance', name: 'balance', component: BalanceUpdate },
+  // Unknown URLs used to render an empty page
+  { path: '/:pathMatch(.*)*', redirect: '/' },
 ]
 
 const router = createRouter({

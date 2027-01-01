@@ -38,7 +38,7 @@
           <div class="w-full bg-gray-700 rounded-full h-2 mt-1">
             <div
               class="bg-purple-500 h-full rounded-full transition-all"
-              :style="{ width: (card.cards / card.cardsNeeded) * 100 + '%' }"
+              :style="{ width: Math.min(100, (card.cards / card.cardsNeeded) * 100) + '%' }"
             ></div>
           </div>
         </div>
